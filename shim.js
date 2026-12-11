@@ -19,6 +19,7 @@
     return data.then(function () {
       var d = window.__CARD || {};
       if (d.title) ms.title = d.title;
+      if (d.sheetEdge != null) ms.sheetEdge = d.sheetEdge;
       if (d.copy && ms.copy) Object.assign(ms.copy, d.copy);
       if (d.copy && d.copy.encore && ms.ui) ms.ui.encore = d.copy.encore;
       var p = d.photo;
