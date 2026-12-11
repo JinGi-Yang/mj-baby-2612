@@ -1,6 +1,7 @@
 // GitHub Pages용 읽기 전용 모드: Claude API(window.claude)를 card.json으로 대신합니다.
 (function () {
   window.__VIEWONLY = true;
+  window.__NOHFOLD = true; // 종이 가운데 가로 접힘선 제거
   var data = fetch('card.json', { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : {}; })
     .catch(function () { return {}; })
